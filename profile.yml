@@ -21,11 +21,13 @@ headline:
   es: Desarrollador full-stack y estudiante de Ciencias de la Computación en la UPC (Lima, Perú)
 pitch:
   en: >-
-    I build web products end to end, from the database and the API to the interface,
-    with TypeScript, React, Node.js and PostgreSQL.
+    I build software end to end, from the database and the API to the interface,
+    with TypeScript, Python and PostgreSQL. These days I also work on threat detection:
+    an open-source SIEM and fixes merged into SigmaHQ.
   es: >-
-    Construyo productos web de punta a punta, desde la base de datos y la API hasta
-    la interfaz, con TypeScript, React, Node.js y PostgreSQL.
+    Construyo software de punta a punta, desde la base de datos y la API hasta
+    la interfaz, con TypeScript, Python y PostgreSQL. Hoy también trabajo en detección
+    de amenazas: un SIEM de código abierto y correcciones integradas en SigmaHQ.
 
 # Short form for the banner and the whoami card, sentence form under the banner.
 open_to:
@@ -58,12 +60,33 @@ projects:
       en: "Online store for an independent artist: original pieces and merch, with a gallery, a cart and payments through Mercado Pago (cards, Yape and Plin). Client project; the code is private."
       es: "Tienda en línea de una artista independiente: obra original y merch, con galería, carrito y pagos con Mercado Pago (tarjeta, Yape y Plin). Proyecto para una clienta; el código es privado."
       
-  - name: Centinela
-    url: https://github.com/DavidRamPari/centinela
+  - name: Ámbar
+    url: https://github.com/DavidRamPari/ambar-siem
     stack: [TypeScript, React, Express, PostgreSQL, Docker]
     desc:
-      en: "Small open-source SIEM: it ingests Linux, web server and Windows Sysmon logs, detects attacks with 1,245 Sigma and correlation rules, maps every alert to MITRE ATT&CK and shows a response playbook in English or Spanish. It detects all 19 attacks in its demo data, backed by 1,342 tests."
-      es: "SIEM pequeño de código abierto: ingiere logs de Linux, de servidores web y de Sysmon de Windows, detecta ataques con 1,245 reglas Sigma y de correlación, mapea cada alerta a MITRE ATT&CK y muestra una guía de respuesta en español o en inglés. Detecta los 19 ataques de su demo y lo respaldan 1,342 tests."
+      en: "Open-source SIEM, formerly Centinela. It reads ten kinds of logs (Windows, Linux, web servers, FortiGate and Microsoft 365), detects attacks with 2,579 Sigma and correlation rules, maps every alert to MITRE ATT&CK and shows a response playbook in English or Spanish. It detects all 24 attacks in its test data, backed by 2,596 tests."
+      es: "SIEM de código abierto, antes Centinela. Lee diez tipos de logs (Windows, Linux, servidores web, FortiGate y Microsoft 365), detecta ataques con 2,579 reglas Sigma y de correlación, mapea cada alerta a MITRE ATT&CK y muestra una guía de respuesta en español o en inglés. Detecta los 24 ataques de sus datos de prueba y lo respaldan 2,596 tests."
+
+  - name: {en: SigmaHQ contributions, es: Aportes a SigmaHQ}
+    url: https://github.com/SigmaHQ/sigma/pulls?q=is%3Apr+author%3ADavidRamPari
+    stack: [Sigma, YAML]
+    desc:
+      en: "Fixes for six Windows detection rules merged into the main Sigma rule repository. Three more fixes and two new rules for exploited vulnerabilities are in review, and I proposed a validator so its CI catches rules that can never match."
+      es: "Correcciones a seis reglas de detección de Windows integradas en el repositorio principal de reglas Sigma. Otras tres correcciones y dos reglas nuevas para vulnerabilidades explotadas están en revisión, y propuse un validador para que su CI detecte reglas que nunca coinciden."
+
+  - name: sigma-playbooks
+    url: https://github.com/DavidRamPari/sigma-playbooks
+    stack: [Sigma, MITRE ATT&CK]
+    desc:
+      en: "Investigation playbooks in English and Spanish for more than 3,700 SigmaHQ rules, written with AI and checked against test events by Ámbar's engine."
+      es: "Guías de investigación en español e inglés para más de 3,700 reglas de SigmaHQ, escritas con IA y comprobadas con eventos de prueba en el motor de Ámbar."
+
+  - name: PictoAdivina
+    url: https://pictoadivina.netlify.app
+    stack: [Python, JavaScript]
+    desc:
+      en: "Pictogram guessing game for the Kallpa educational association, built by a team of four for an AI course. I worked on the game logic and the Q-learning agent that picks which hint to give; we tested it against an ID3 tree over 28,800 simulated games."
+      es: "Juego de adivinanzas con pictogramas para la Asociación Educativa Kallpa, hecho en un equipo de cuatro para el curso de Inteligencia Artificial. Me encargué de la lógica del juego y del agente de Q-learning que elige qué ayuda dar; lo evaluamos frente a un árbol ID3 en 28,800 partidas simuladas."
   # Hidden entries stay here for later. Set `show: true` to list one.
   - name: {en: DavidRamPari (this profile), es: DavidRamPari (este perfil)}
     show: false
